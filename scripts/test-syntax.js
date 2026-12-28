@@ -26,6 +26,8 @@ for (const name of [
   "path/canonicalize",
   "db/open",
   "workflow/mcp-handle",
+  "agent/max-tokens",
+  "llm/model-info",
 ]) {
   assert(matches(canonicalPattern, name), "documented symbol not matched: " + name);
 }
